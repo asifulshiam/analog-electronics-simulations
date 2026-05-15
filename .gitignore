@@ -1,0 +1,14 @@
+# Multisim backup/temp files
+*.ms14~
+*.bak
+*.ldb
+*.lel
+
+# macOS
+.DS_Store
+.AppleDouble
+__MACOSX/
+
+# Windows
+Thumbs.db
+desktop.ini
