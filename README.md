@@ -1,7 +1,6 @@
 # Analog Electronics Simulations
 
-Multisim simulations from EEE111L — Analog Electronics Lab, North South University.
-Covers diodes, BJTs, MOSFETs, and passive RC/RL circuits.
+NI Multisim simulations of analog electronics circuits: diodes, BJTs, MOSFETs, and passive RC/RL circuits.
 
 ## Contents
 
@@ -32,13 +31,13 @@ Series clipper, parallel clipper (biased), and DC clamper. Input triangular wave
 ![Clipper output](screenshots/clipper.PNG)
 
 ### Exp 4 — Zener Diode Applications
-Reverse-bias I-V characteristics of a 5 V Zener diode, load regulation, and line regulation.
+Reverse-bias I-V characteristics of a Zener diode, load regulation, and line regulation. Simulated with an 8.2 V Zener (BZT52H-C8V2).
 
 | I-V setup | I-V curve | Load regulation | Line regulation |
 |---|---|---|---|
 | ![](screenshots/pot/t1.PNG) | ![](screenshots/pot/2_i-v.PNG) | ![](screenshots/pot/2_220_vl.PNG) | ![](screenshots/pot/3.PNG) |
 
-### Exp 5 — BJT CE Characteristics (C828)
+### Exp 5 — BJT CE Characteristics (2N2222)
 Input characteristics (IB vs VBE) and output characteristics (IC vs VCE) at IB = 20 µA and 30 µA. β extraction and Q-point.
 
 | Varying VCC | Varying VBB | Output measurement |
@@ -46,7 +45,7 @@ Input characteristics (IB vs VBE) and output characteristics (IC vs VCE) at IB =
 | ![](screenshots/lab5/input/5_1%20varying%20Vcc.PNG) | ![](screenshots/lab5/input/5_3%20varying%20vbb.PNG) | ![](screenshots/lab5/output/5_3%20varying%20Vcc%20to%20measure%20Vce,%20Vrc.PNG) |
 
 ### Exp 6 — BJT Biasing (Fixed vs Self Bias)
-Q-point stability comparison using C828 and BD135 transistors with different β values.
+Q-point stability comparison using 2N2222 and BD135 transistors with different β values.
 
 | Setup | Varying RB | VCE at VCC/2 |
 |---|---|---|
@@ -62,18 +61,20 @@ Enhancement NMOS as a switch. VGS swept to observe channel formation. VDD = 15 V
 ### RC Circuits
 Charging, discharging, and time constant measurement on oscilloscope.
 
+| Charging | Discharging | Time constant |
+|---|---|---|
+| ![](simulations/rc/charging%20voltage.jpg) | ![](simulations/rc/discharge%20voltage.jpg) | ![](simulations/rc/time.jpg) |
+
 ### RL Circuits
 Transient step response for two RL configurations on oscilloscope.
+
+| Two-channel oscilloscope | Tektronix oscilloscope |
+|---|---|
+| ![](simulations/rl/circuit.jpg) | ![](simulations/rl/digital%20oscilloscope.jpg) |
 
 ## Tools
 
 - NI Multisim 14 — open `.ms14` files with Multisim 14.0 or later
-
-## Course
-
-EEE111L / ETE111L — Analog Electronics Lab  
-Department of Electrical & Computer Engineering  
-North South University
 
 ## License
 
@@ -81,4 +82,4 @@ MIT — see [LICENSE](LICENSE). Free for educational reuse.
 
 ## Author
 
-Asiful Shiam — [github.com/asifulshiam](https://github.com/asifulshiam)
+GitHub: [asifulshiam](https://github.com/asifulshiam)
