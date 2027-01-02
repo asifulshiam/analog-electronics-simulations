@@ -74,7 +74,8 @@ Transient step response for two RL configurations on oscilloscope.
 
 ## Tools
 
-- NI Multisim 14 — open `.ms14` files with Multisim 14.0 or later
+- NI Multisim 14 (Windows only) — open `.ms14` files with Multisim 14.0 or later
+- No Multisim? The screenshots above show the results without it
 
 ## License
 
